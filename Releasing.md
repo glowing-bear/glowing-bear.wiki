@@ -1,0 +1,21 @@
+# Releasing
+## Summary
+We have two principal branches:
+* The `master` branch, that contains the latest version of the project.
+* The `gh-pages` branch is the commit that is hosted on [https://glowing-bear.github.io/glowing-bear](https://glowing-bear.github.io/glowing-bear) and is considered stable.
+
+Once in a while we want to do a release of the project by deploying master on gh-pages
+
+## Before releasing
+* If the release contains new features we should announce our intention of releasing on #glowing-bear to give tester enough time to test
+
+## When releasing
+### Checklist
+* Bump versions in `manifest.json` and `manifest.webapp`
+* Commit the changes
+* Tag the commit
+* Merge `master` in `gh-pages`
+* Push to origin (and don't forget to push the tags as well)
+
+## After releasing
+* Bugs that are linked to a particular release should be treated in priority
