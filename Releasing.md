@@ -11,7 +11,7 @@ Once in a while we want to do a release of the project by deploying master on gh
 
 ## When releasing
 ### Checklist
-* Bump versions in `manifest.json` and `manifest.webapp`
+* Bump versions in `manifest.json`, `package.json` and `manifest.webapp`
 * Commit the changes
 * Tag the commit
 * Merge `master` in `gh-pages`
