@@ -16,8 +16,9 @@ Once in a while we want to do a release of the project by deploying master on gh
 * Tag the commit
 * Merge `master` in `gh-pages`
   * Make sure to resolve potential conflicts in the JavaScript includes from minification
-* Minify the JavaScript files with `npm run minify` and stage `min.js` and `min.map`
+* Minify the JavaScript files with `npm run minify` and commit `min.js` and `min.map`
 * Push to origin (and don't forget to push the tags as well)
 
 ## After releasing
+* Write the release notes
 * Bugs that are linked to a particular release should be treated in priority
