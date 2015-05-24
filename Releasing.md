@@ -7,7 +7,7 @@ We have two principal branches:
 Once in a while we want to do a release of the project by deploying master on gh-pages
 
 ## Before releasing
-* If the release contains new features we should announce our intention of releasing on #glowing-bear to give tester enough time to test
+* If the release contains new features we should announce our intention of releasing on #glowing-bear to give potential testers enough time to test
 
 ## When releasing
 ### Checklist
