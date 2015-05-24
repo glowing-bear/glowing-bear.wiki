@@ -1,5 +1,3 @@
-# Manual testing
-
 ## Documentation
 * On the frontpage, can you expand / collapse boxes in the accordion?
 * Are the encryption configuration instructions accurate?
