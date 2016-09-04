@@ -1,4 +1,8 @@
-[TODO: motivation]
+Whether there's a nasty firewall in your way or you don't want to have to rotate certificates in more than one place, there are many good reasons to proxy your relay behind your web server. It's easy to do this because the relay only listens to the `/weechat` endpoint, so everything else goes to your web server as normal. This way, you can use it on port 443 without issues. Neat, huh?
+
+## Things to remember
+
+Ensure that the relay is accessible only via TLS (SSL). You don't want to accidentally connect to it over unencrypted http. (Access to the WeeChat relay means you can do `/exec`, so anyone with the relay password can gain access to your server!). **Make sure you always use encryption to connect to your relay!**
 
 ## nginx
 
