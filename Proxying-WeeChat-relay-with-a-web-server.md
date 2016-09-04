@@ -4,14 +4,10 @@
 
 An example configuration could look like this, with your usual web server configuration where the ellipsis (`[...]`) is:
 ```nginx
-upstream weechat {
-    server 127.0.0.1:8000;
-}
-
 server {
         [...]
         location /weechat {
-                proxy_pass https://weechat;
+                proxy_pass http://localhost:8000/weechat;
                 proxy_http_version 1.1;
                 proxy_set_header Upgrade $http_upgrade;
                 proxy_set_header Connection "Upgrade";
