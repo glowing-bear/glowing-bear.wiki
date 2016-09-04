@@ -8,18 +8,19 @@ Ensure that the relay is accessible only via TLS (SSL). You don't want to accide
 
 An example configuration could look like this, with your usual web server configuration where the ellipsis (`[...]`) is:
 ```nginx
-limit_req_zone $binary_remote_addr zone=weechat:10m rate=5r/m;  # Set up brute force protection
+# Set up brute force protection
+limit_req_zone $binary_remote_addr zone=weechat:10m rate=5r/m;
 server {
-        [...] # Your config goes here!
-        location /weechat {
-                proxy_pass http://localhost:8000/weechat; # Change the port to the one your relay uses
-                proxy_http_version 1.1;
-                proxy_set_header Upgrade $http_upgrade;   # These two lines ensure that the connection
-                proxy_set_header Connection "Upgrade";    # is upgraded to a WebSocket
-                proxy_read_timeout 604800;                # This prevents timeouts (unwanted disconnects)
-                proxy_set_header X-Real-IP $remote_addr;  # Let WeeChat see the client's IP
-                limit_req zone=weechat burst=1 nodelay;   # Brute force prevention
-        }
+    [...] # Your config goes here!
+    location /weechat {
+        proxy_pass http://localhost:8000/weechat; # Change the port to your relay's
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;   # These two lines ensure that the
+        proxy_set_header Connection "Upgrade";    # connection is upgraded to a WebSocket
+        proxy_read_timeout 604800;                # Prevent timeouts (random disconnects)
+        proxy_set_header X-Real-IP $remote_addr;  # Let WeeChat see the client's IP
+        limit_req zone=weechat burst=1 nodelay;   # Brute force prevention
+    }
 }
 ```
 
