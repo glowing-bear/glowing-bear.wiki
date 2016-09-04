@@ -3,7 +3,7 @@
 ## nginx
 
 An example configuration could look like this, with your usual web server configuration where the ellipsis (`[...]`) is:
-```
+```nginx
 upstream weechat {
     server 127.0.0.1:8000;
 }
@@ -23,7 +23,7 @@ server {
 
 ## Apache
 
-```
+```apache
 ProxyPass "/weechat" "ws://localhost:8000/weechat"
 ProxyPassReverse "/weechat" "ws://localhost:8000/weechat"
 ```
