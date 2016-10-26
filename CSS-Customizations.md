@@ -23,7 +23,7 @@ If you don't like the readmarker, kill it with
 
 ## Suppress repeated prefix
 
-When there are several contiguous messages from the same user, this hides the username on lines `2-n` [ [source](https://github.com/glowing-bear/glowing-bear/pull/605#issuecomment-254647847) ]
+When there are several contiguous messages from the same user, this replaces the username with a `↪` on all but the first [ [source](https://github.com/glowing-bear/glowing-bear/pull/605#issuecomment-254647847) ]
 
 ```css
 .repeated-prefix span {
