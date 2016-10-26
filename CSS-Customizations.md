@@ -20,3 +20,37 @@ If you don't like the readmarker, kill it with
 ```css
 #readmarker { display:none; }
 ```
+
+## Suppress repeated prefix
+
+When there are several contiguous messages from the same user, this hides the username on lines `2-n` [ [source](https://github.com/glowing-bear/glowing-bear/pull/605#issuecomment-254647847) ]
+
+```css
+.repeated-prefix span {
+    position: relative;
+    left: -1000px;
+}
+
+.repeated-prefix span.hidden-bracket {
+    position: absolute;
+    left: -1000px;
+}
+
+.repeated-prefix span:after {
+    content:"↪";
+    position: relative;
+    left: 1000px;
+}
+
+.repeated-prefix span.highlight {
+    position: initial;
+    left: initial;
+}
+
+.repeated-prefix span.hidden-bracket:after,
+.repeated-prefix span.highlight:after {
+    content: initial;
+    position: initial;
+    left: initial;
+}
+```
