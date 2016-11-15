@@ -64,7 +64,8 @@ If you use Glowing Bear in a narrow window on the desktop, you may end up with t
     -webkit-transform: translate(0,0);
 }
 
-.content[sidebar-state=hidden] #bufferlines, .content[sidebar-state=hidden] .footer {
+.content[sidebar-state=hidden] #bufferlines,
+.content[sidebar-state=hidden] .footer {
     margin-left: 200px;
 }
 ```
