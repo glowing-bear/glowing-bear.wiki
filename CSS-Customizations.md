@@ -54,3 +54,17 @@ When there are several contiguous messages from the same user, this replaces the
     left: initial;
 }
 ```
+
+## Suppress hiding of buffer list in mobile layout
+You might want to have the bufferlist always visible in the mobile layout. If so, you can use this:
+
+```css
+#sidebar[data-state=hidden] {
+    transform: translate(0,0);
+    -webkit-transform: translate(0,0);
+}
+
+.content[sidebar-state=hidden] #bufferlines, .content[sidebar-state=hidden] .footer {
+    margin-left: 200px;
+}
+```
