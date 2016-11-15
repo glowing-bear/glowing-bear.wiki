@@ -56,7 +56,7 @@ When there are several contiguous messages from the same user, this replaces the
 ```
 
 ## Suppress hiding of buffer list in mobile layout
-You might want to have the bufferlist always visible in the mobile layout. If so, you can use this:
+If you use Glowing Bear in a narrow window on the desktop, you may end up with the mobile layout. If you want to keep the buffer list visible, this works: [ [source](https://github.com/glowing-bear/glowing-bear/issues/869#issuecomment-260630693) ]
 
 ```css
 #sidebar[data-state=hidden] {
