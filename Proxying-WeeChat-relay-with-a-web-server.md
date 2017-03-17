@@ -32,3 +32,16 @@ Make sure the modules ```proxy``` and ```proxy_wstunnel``` are loaded. Then add 
 ProxyPass "/weechat" "ws://localhost:8000/weechat"
 ProxyPassReverse "/weechat" "ws://localhost:8000/weechat"
 ```
+
+## Caddy
+
+Configuring [Caddy](https://github.com/mholt/caddy) as a SSL proxy could not be easier. Add this your `Caddyfile`:
+
+```nginx
+sub.domain.name:443 { #change to point to your (sub-)domain
+    proxy /weechat localhost:9001 { #change to your relay port
+        websocket
+    }
+}
+```
+As always, Caddy will take care of the certificate auotmagically!
