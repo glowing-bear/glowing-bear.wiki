@@ -38,8 +38,8 @@ ProxyPassReverse "/weechat" "ws://localhost:8000/weechat"
 Configuring [Caddy](https://github.com/mholt/caddy) as a SSL proxy could not be easier. Add this your `Caddyfile`:
 
 ```nginx
-sub.domain.name:443 { #change to point to your (sub-)domain
-    proxy /weechat localhost:9001 { #change to your relay port
+sub.domain.name { # change to point to your (sub-)domain
+    proxy /weechat localhost:9001 { # change to your relay port
         websocket
     }
 }
