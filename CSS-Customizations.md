@@ -1,5 +1,4 @@
-This is a list of some popular CSS customizations for Glowing Bear. You can use them by copying and pasting them into the "Custom CSS" box in the settings (on https://latest.glowing-bear.org only, for now)
-
+This is a list of some popular CSS customizations for Glowing Bear. You can use them by copying and pasting them into the "Custom CSS" box in the settings.
 ## Change global font
 
 If you want to use the excellent Lato font everywhere, add
