@@ -68,3 +68,9 @@ If you use Glowing Bear in a narrow window on the desktop, you may end up with t
     margin-left: 200px;
 }
 ```
+
+## Hide/Remove "Show \<Item\>" Button
+If you never want to have the option to open an embedded item, you can disable it with:
+```css
+#bufferlines .btn {visibility: hidden; height: 0px;}
+```
