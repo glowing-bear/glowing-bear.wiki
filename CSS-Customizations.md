@@ -74,3 +74,22 @@ If you never want to have the option to open an embedded item, you can disable i
 ```css
 #bufferlines .btn {visibility: hidden; height: 0px;}
 ```
+
+## Larger input bar
+
+If you need more space to type, expand the input bar.  The values here provide 3 lines when font is 18px.
+```css
+#sendMessage {
+    height: 80px;
+    padding-top: 1px;
+    padding-bottom: 1px;
+    font-size: 1.3em;
+}
+#bufferlines {
+    padding-top: 80px; /* topbar */
+    bottom: 80px;      /* input bar */
+}
+.footer {
+    height: 80px;
+}
+```
