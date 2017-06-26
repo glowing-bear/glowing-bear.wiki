@@ -77,19 +77,18 @@ If you never want to have the option to open an embedded item, you can disable i
 
 ## Larger input bar
 
-If you need more space to type, expand the input bar.  The values here provide 3 lines when font is 18px.
+If you need more space to type, enlarge the input bar.  The values here provides space for about 3 lines with the default settings. Replace `60px` by a value of your choosing to customize further.
 ```css
 #sendMessage {
-    height: 80px;
+    height: 60px;
     padding-top: 1px;
     padding-bottom: 1px;
-    font-size: 1.3em;
 }
 #bufferlines {
-    padding-top: 80px; /* topbar */
-    bottom: 80px;      /* input bar */
+    padding-top: 60px; /* topbar */
+    bottom: 60px;      /* input bar */
 }
 .footer {
-    height: 80px;
+    height: 60px;
 }
 ```
