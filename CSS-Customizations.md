@@ -92,3 +92,12 @@ If you need more space to type, enlarge the input bar.  The values here provides
     height: 60px;
 }
 ```
+
+## No break in the middle of words
+
+If you don't want a new line in the middle of your words.
+```
+td.message {
+    word-break: normal;
+}
+```
