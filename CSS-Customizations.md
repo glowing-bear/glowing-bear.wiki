@@ -93,9 +93,9 @@ If you need more space to type, enlarge the input bar.  The values here provides
 }
 ```
 
-## No break in the middle of words
+## Firefox: no break in the middle of words
 
-If you don't want a new line in the middle of your words.
+Firefox has trouble with breaking words correctly and will break in the middle of the word. If you want to avoid this at the cost of _rarely_ having a horizontal scroll bar, this is how to do it.
 ```css
 td.message {
     word-break: normal;
