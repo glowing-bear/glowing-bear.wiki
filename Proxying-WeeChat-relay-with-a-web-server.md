@@ -45,4 +45,4 @@ sub.domain.name { # change to point to your (sub-)domain
     }
 }
 ```
-As always, Caddy will take care of the certificate auotmagically!
+As always, Caddy will take care of the certificate automagically!
