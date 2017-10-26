@@ -101,3 +101,23 @@ td.message {
     word-break: normal;
 }
 ```
+
+## Move bufferlist (sidebar) to the right
+
+This one is just a quick hack and could likely benefit from improvement. It's only tested on the desktop layout.
+```css
+#sidebar, #sidebar[data-state=visible]
+  { left:inherit; right: 0px !important; }
+.content #bufferlines,
+.content[sidebar-state="visible"] #bufferlines
+  { margin-left: 0px!important; margin-right: 300px !important; }
+#nicklist { right: 200px; }
+#topbar .title { left: 110px !important; }
+.content[sidebar-state=visible] .footer
+  { margin-right: 300px !important; padding-left: 0px}
+@media(min-width: 1400px) {
+  .content[sidebar-state="visible"] #bufferlines,
+  .content[sidebar-state=visible] .footer
+  { margin-right: 345px!important; }
+}
+```
