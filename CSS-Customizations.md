@@ -3,6 +3,8 @@ This is a list of some popular CSS customizations for Glowing Bear. You can use 
 
 If you want to use the excellent Lato font everywhere, add
 ```css
+@import url('https://fonts.googleapis.com/css?family=Lato');
+
 body { font-family: 'Lato', sans-serif; }
 ```
 
