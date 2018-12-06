@@ -4,6 +4,8 @@ First, you should really really really use encryption (TLS, also called SSL). Th
 
 If you're on a mobile device, self-signed certificates are a world of hurt (especially on Apple devices). You're better of getting a trusted certificate from [Let's Encrypt](https://letsencrypt.org/). This is also worthwhile for desktop machines, as it's just less hassle all around.
 
+If you're using chrome there are several ports which are [blocked](https://src.chromium.org/viewvc/chrome/trunk/src/net/base/net_util.cc?view=markup#l70) for security reasons, including 6667. To avoid problems choose a different port for your relay.
+
 If it still doesn't work, here are some things you can try:
 - navigate to `https://<host>:<port>/weechat` (e.g. `https://foo.bar:9002/weechat`) in your browser. Do you get a certificate warning/error? If so, your certificate isn't set up properly. Correct behaviour would be a blank page.
 - did you run `/relay sslcertkey` after setting your certificate? Try re-running it.
