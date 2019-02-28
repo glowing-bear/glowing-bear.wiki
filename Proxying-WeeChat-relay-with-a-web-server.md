@@ -4,6 +4,8 @@ Whether there's a nasty firewall in your way or you don't want to have to rotate
 
 Ensure that the relay is accessible only via TLS (SSL). You don't want to accidentally connect to it over unencrypted http. (Access to the WeeChat relay means you can do `/exec`, so anyone with the relay password can gain access to your server!). **Make sure you always use encryption to connect to your relay!**
 
+Note for CentOS/RHEL: The default SELinux policy will prevent nginx from communicating with the Weechat relay. To fix this, execute `setsebool -P httpd_can_network_connect 1`.
+
 ## nginx
 
 An example configuration could look like this, with your usual web server configuration where the ellipsis (`[...]`) is:
