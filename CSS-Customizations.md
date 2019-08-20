@@ -123,3 +123,21 @@ This one is just a quick hack and could likely benefit from improvement. It's on
   { margin-right: 345px!important; }
 }
 ```
+
+## Prevent backticks from formatting text as code
+
+This will make `code blocks` created by backticks appear identical to the plain text equivalent.
+```css
+.message .hidden-bracket {
+  position: static;
+}
+
+code {
+  padding: 0px;
+  border: none;
+  font-size: 100%;
+  font-family: inherit;
+  color: inherit;
+  background-color: inherit;
+}
+```
