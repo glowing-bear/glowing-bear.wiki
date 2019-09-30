@@ -47,3 +47,39 @@ sub.domain.name { # change to point to your (sub-)domain
 }
 ```
 As always, Caddy will take care of the certificate automagically!
+
+## HAProxy
+
+HAProxy can be used to terminate SSL for Glowing Bear, so you don't need to load a certificate into WeeChat. Glowing Bear will connect to an SSL frontend in HAProxy. The backend connects unencrypted to 127.0.0.1 (assuming that's where WeeChat is running). With CertBot, you can automatically renew the certificate and then reload HAProxy.
+
+```haproxy
+global
+  maxconn 100
+  daemon
+  ssl-default-bind-ciphers EECDH+AESGCM:EDH+AESGCM:AES256+EECDH:AES256+EDH
+  ssl-default-bind-options no-sslv3 no-tls-tickets
+  tune.ssl.default-dh-param 2048
+
+defaults
+  log global
+  mode http
+  option httplog
+  timeout connect 60s
+  timeout client 60s
+  timeout server 60s
+  timeout check 60s
+  timeout tunnel 1h
+
+frontend irc.domain.com 
+  bind *:80
+  bind *:443 ssl crt /path/to/your/full/cert.pem 
+  
+  redirect scheme https code 302 if !{ ssl_fc }
+  reqadd X-Forwarded-Proto:\ https if { ssl_fc }
+
+  use_backend irc.domain.com if { hdr(host) -i irc.domain.com }
+
+backend irc.domain.com
+  option forwardfor header X-Real-IP
+  server irc 127.0.0.1:9001
+```
