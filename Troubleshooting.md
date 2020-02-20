@@ -10,7 +10,7 @@ If it still doesn't work, here are some things you can try:
 - navigate to `https://<host>:<port>/weechat` (e.g. `https://foo.bar:9002/weechat`) in your browser. Do you get a certificate warning/error? If so, your certificate isn't set up properly. Correct behaviour would be a blank page.
 - did you run `/relay sslcertkey` after setting your certificate? Try re-running it.
 - are you using an ad- or scriptblocker? If so check if websocket/xhr-connections to your server are allowed
-- let our bot diagnose your TLS setup, query `lorelai` on freenode and type `>tls <host>:<port>` (substituting host and port as above)
+- let our bot diagnose your TLS setup, query `lorelai` on freenode and type `>ttls <host>:<port>` (substituting host and port as above)
 
 If you can connect fine with your desktop/laptop, but are having trouble on your phone, you're most likely missing one or more intermediate CAs in your `relay.pem`. You can diagnose this with `lorelai` as above. Include *all* relevant intermediates and re-run `/relay sslcertkey`.
 
