@@ -37,16 +37,27 @@ ProxyPassReverse "/weechat" "ws://localhost:8000/weechat"
 
 ## Caddy
 
+### Caddy 1
+
 Configuring [Caddy](https://github.com/mholt/caddy) as a SSL proxy could not be easier. Add this your `Caddyfile`:
 
-```bash
+```none
 sub.domain.name { # change to point to your (sub-)domain
     proxy /weechat localhost:9001 { # change to your relay port
         websocket
     }
 }
 ```
+
 As always, Caddy will take care of the certificate automagically!
+
+### Caddy 2
+
+```none
+sub.domain.name {
+    reverse_proxy /weechat localhost:9001
+}
+```
 
 ## HAProxy
 
