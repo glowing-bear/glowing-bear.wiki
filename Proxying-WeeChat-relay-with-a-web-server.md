@@ -14,7 +14,7 @@ An example configuration could look like this, with your usual web server config
 limit_req_zone $binary_remote_addr zone=weechat:10m rate=5r/m;
 server {
     [...] # Your config goes here!
-    location /weechat {
+    location = /weechat {
         proxy_pass http://localhost:8000/weechat; # Change the port to your relay's
         proxy_http_version 1.1;
         proxy_set_header Upgrade $http_upgrade;   # These two lines ensure that the
