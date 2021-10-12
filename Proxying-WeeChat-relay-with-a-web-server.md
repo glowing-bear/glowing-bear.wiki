@@ -1,4 +1,6 @@
-Whether there's a nasty firewall in your way or you don't want to have to rotate certificates in more than one place, there are many good reasons to proxy your relay behind your web server. It's easy to do this because the relay only listens to the `/weechat` endpoint, so everything else goes to your web server as normal. This way, you can use it on port 443 without issues. Neat, huh?
+Whether there's a nasty firewall in your way or you don't want to have to rotate certificates in more than one place, there are many good reasons to proxy your relay behind your web server. It's easy to do this because the relay only listens to the `/weechat` endpoint, so everything else goes to your web server as normal. This way, you can use it on port 443 without issues. Neat, huh? 
+
+Alternatively, you can specify a custom endpoint by setting WeeChat relay hostname to: `<your host>:443/<your websocket>` and also setting the matching endpoint location in the proxy. This allows multiple proxies on the same webserver to point to different instances of weechat on different relay ports.
 
 ## Things to remember
 
