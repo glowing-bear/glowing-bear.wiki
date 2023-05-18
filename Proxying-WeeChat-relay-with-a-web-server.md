@@ -28,7 +28,7 @@ server {
 }
 ```
 
-## Apache
+## Apache (up to version 2.4.46)
 
 Make sure the modules ```proxy``` and ```proxy_wstunnel``` are loaded. Then add the following to your SSL enabled server configuration:
 
