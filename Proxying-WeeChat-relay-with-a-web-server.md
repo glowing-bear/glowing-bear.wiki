@@ -36,6 +36,13 @@ Make sure the modules ```proxy``` and ```proxy_wstunnel``` are loaded. Then add 
 ProxyPass "/weechat" "ws://localhost:8000/weechat"
 ProxyPassReverse "/weechat" "ws://localhost:8000/weechat"
 ```
+## Apache (version 2.4.47 and later)
+
+Make sure the modules ```proxy``` and ```proxy_http``` are loaded. Then add the following to your SSL enabled server configuration:
+
+```apache
+ProxyPass "/weechat" "http://localhost:8000/weechat" upgrade=websocket
+```
 
 ## Caddy
 
