@@ -41,6 +41,7 @@ ProxyPassReverse "/weechat" "ws://localhost:8000/weechat"
 Make sure the modules ```proxy``` and ```proxy_http``` are loaded. Then add the following to your SSL enabled server configuration:
 
 ```apache
+ProxyRequests off
 ProxyPass "/weechat" "http://localhost:8000/weechat" upgrade=websocket
 ```
 
