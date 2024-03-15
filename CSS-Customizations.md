@@ -144,7 +144,7 @@ code {
 
 ## Ellipse long nicknames
 
-This was ellipse nicknames long enough to overflow:
+This will ellipse nicknames long enough to overflow:
 
 ```css
 #nicklist li,
