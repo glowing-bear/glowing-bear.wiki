@@ -142,7 +142,7 @@ code {
 }
 ```
 
-### Ellipse long nicknames
+## Ellipse long nicknames
 
 This was ellipse nicknames long enough to overflow:
 
