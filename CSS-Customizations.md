@@ -141,3 +141,16 @@ code {
   background-color: inherit;
 }
 ```
+
+### Ellipse long nicknames
+
+This was ellipse nicknames long enough to overflow:
+
+```css
+#nicklist li,
+#nicklist a {
+    display: block;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+```
