@@ -77,6 +77,12 @@ If you never want to have the option to open an embedded item, you can disable i
 #bufferlines .btn {visibility: hidden; height: 0px;}
 ```
 
+## Change video embed width
+If you find vertical-videos embed overly tall, they can be changed to better fit your screen. Values dependent on display resolution and browser zoom. These work alright with 1920x1080 at 140%. If you go too small, the fullscreen button might get squished out:
+```css
+#bufferlines video.embed {height: 350px; width: 600px;}
+```
+
 ## Larger input bar
 
 If you need more space to type, enlarge the input bar.  The values here provides space for about 3 lines with the default settings. Replace `60px` by a value of your choosing to customize further.
