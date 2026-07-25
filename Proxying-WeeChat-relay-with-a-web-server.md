@@ -65,7 +65,9 @@ As always, Caddy will take care of the certificate automagically!
 
 ```none
 sub.domain.name {
-    reverse_proxy /weechat localhost:9001
+    reverse_proxy /weechat localhost:9001 {
+        header_up X-Real-IP {remote_host} # Let WeeChat see the client's IP
+    }
 }
 ```
 
